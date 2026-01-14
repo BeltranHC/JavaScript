@@ -41,5 +41,12 @@ const numeroConst = 42; // number
 const booleanoConst = true; // boolean
 
 // 9. A continuación, modifica los valores de las constantes
+// saludoConst = "buenos dias"; // Error
+// numeroConst = 100; // Error
+// booleanoConst = false; // Error
 
 // 10. Comenta las líneas que produzcan algún tipo de error al ejecutarse
+// Las líneas que intentan modificar las constantes están comentadas para evitar errores
+// saludoConst = "buenos dias"; // Error
+// numeroConst = 100; // Error
+// booleanoConst = false; // Error
