@@ -31,6 +31,9 @@ numero = 100;
 booleano = false;
 
 // 7. A continuación, modifica los valores de las variables por otros de distinto tipo
+saludo = 25;
+numero = "cincuenta";
+booleano = "verdadero";
 
 // 8. Declara constantes con valores asociados a todos los tipos de datos primitivos
 
