@@ -16,6 +16,9 @@ let saludo = "hola"; // string
 let numero = 42; // number
 let booleano = true; // boolean
 // 4. Imprime por consola el valor de todas las variables
+console.log(saludo);
+console.log(numero);
+console.log(booleano);
 
 // 5. Imprime por consola el tipo de todas las variables
 
