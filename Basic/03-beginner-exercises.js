@@ -26,6 +26,9 @@ console.log(typeof numero);
 console.log(typeof booleano);
 
 // 6. A continuación, modifica los valores de las variables por otros del mismo tipo
+saludo = "buenos dias";
+numero = 100;
+booleano = false;
 
 // 7. A continuación, modifica los valores de las variables por otros de distinto tipo
 
