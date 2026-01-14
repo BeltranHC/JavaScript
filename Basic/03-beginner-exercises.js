@@ -21,6 +21,9 @@ console.log(numero);
 console.log(booleano);
 
 // 5. Imprime por consola el tipo de todas las variables
+console.log(typeof saludo);
+console.log(typeof numero);
+console.log(typeof booleano);
 
 // 6. A continuación, modifica los valores de las variables por otros del mismo tipo
 
