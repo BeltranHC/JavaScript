@@ -4,11 +4,17 @@ Vídeo: https://youtu.be/1glVfFxj8a4?t=4733
 */
 
 // 1. Escribe un comentario en una línea
+// Hola este es un comentario simple
 
 // 2. Escribe un comentario en varias líneas
+/*
+holaaa como esta jr
+*/
 
 // 3. Declara variables con valores asociados a todos los datos de tipo primitivos
-
+let saludo = "hola"; // string
+let numero = 42; // number
+let booleano = true; // boolean
 // 4. Imprime por consola el valor de todas las variables
 
 // 5. Imprime por consola el tipo de todas las variables
