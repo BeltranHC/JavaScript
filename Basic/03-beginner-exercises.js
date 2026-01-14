@@ -36,6 +36,9 @@ numero = "cincuenta";
 booleano = "verdadero";
 
 // 8. Declara constantes con valores asociados a todos los tipos de datos primitivos
+const saludoConst = "hola"; // string
+const numeroConst = 42; // number
+const booleanoConst = true; // boolean
 
 // 9. A continuación, modifica los valores de las constantes
 
